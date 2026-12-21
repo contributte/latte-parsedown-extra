@@ -8,3 +8,5 @@ if (@!include __DIR__ . '/../vendor/autoload.php') {
 }
 
 Environment::setup(__DIR__);
+
+error_reporting(E_ALL & ~E_DEPRECATED & ~E_WARNING);

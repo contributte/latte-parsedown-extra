@@ -11,7 +11,7 @@
     }
   ],
   "require": {
-    "php": ">=8.2",
+    "php": ">=8.3",
     "erusev/parsedown": "^1.7.4",
     "erusev/parsedown-extra": "^0.8.1",
     "latte/latte": "^3.0.12",
