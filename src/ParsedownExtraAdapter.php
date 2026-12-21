@@ -32,7 +32,7 @@ class ParsedownExtraAdapter
 	{
 		$this->onProcess($text, $this);
 
-		return $this->parsedown->parse($text);
+		return $this->parsedown->text($text);
 	}
 
 	public function processLine(mixed $line): string
